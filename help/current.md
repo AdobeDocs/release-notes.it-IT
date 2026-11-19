@@ -6,9 +6,9 @@ last-update: November 2026
 last-substantial-update: 2026-13-2026
 author: mfrei
 mini-toc-levels: 2
-source-git-commit: 97d463e887b69dbfab6ccd26a89dbc472c512c31
+source-git-commit: 2af6881cef5361493a998e137976b76342790be8
 workflow-type: tm+mt
-source-wordcount: '35000'
+source-wordcount: '35075'
 ht-degree: 11%
 ---
 # Note sulla versione centrale di [!DNL CX Enterprise] - novembre 2026 {#top}
@@ -82,7 +82,9 @@ Ultimo aggiornamento: **19 novembre 2026**
 
 ## Video e articoli di supporto più recenti {#articles}
 
-Collegamenti alle esercitazioni video più recenti e agli [articoli di supporto](https://experienceleague.adobe.com/support/v2/en/?lang=it) per applicazione. Per la documentazione del prodotto relativa a funzioni e correzioni, vai a [note sulla versione per applicazione](#application-release-notes) oppure utilizza il collegamento note sulla versione in ogni sezione.
+Collegamenti alle esercitazioni video più recenti e agli [articoli di supporto](https://experienceleague.adobe.com/support/v2/en/?lang=it) per applicazione.
+
+**Ricerca delle note sulla versione?** Andare alla [tabella delle note sulla versione](#application-release-notes) per le nuove funzioni e le correzioni per applicazione. Le sezioni seguenti elencano solo video e articoli di supporto.
 
 * [Adobe [!DNL CX Enterprise Coworker]](#ai)
 * [[!DNL Adobe Experience Platform]](#tutorials-aep)
@@ -143,7 +145,7 @@ Trova le risorse di apprendimento più recenti pubblicate per le funzionalità d
 
 Per le note cumulative sulla versione, consulta [Note sulla versione di Adobe System Status](system-status-release-notes.md).
 
-### [!DNL Adobe Experience Platform] - risorse più recenti {#tutorials-aep}
+### [!DNL Adobe Experience Platform] video e articoli di supporto {#tutorials-aep}
 
 Per le nuove funzioni e le correzioni, consulta le [[!DNL Experience Platform] note sulla versione](https://experienceleague.adobe.com/it/docs/experience-platform/release-notes/latest){target="_blank"}.
 
@@ -170,7 +172,7 @@ New articles and updates to existing articles for [!DNL Experience Platform].
 | June 2026 | [SFTP destination connection fails in Adobe Experience Platform](https://experienceleague.adobe.com/it/docs/experience-cloud-kcs/kbarticles/ka-33771) | New article | Learn about the solutions to the issue when the SFTP destination connection fails in Adobe Experience Platform even when all required IP addresses are allow-listed and the credentials are correct because the SFTP server supports only outdated SSH key exchange algorithms that are incompatible with the validator. |
 -->
 
-### [!DNL Adobe Real-Time CDP] {#tutorials-rtcdp}
+### [!DNL Adobe Real-Time CDP] video e articoli di supporto {#tutorials-rtcdp}
 
 Per le nuove funzioni e le correzioni, consulta le [[!DNL Experience Platform] note sulla versione](https://experienceleague.adobe.com/it/docs/experience-platform/release-notes/latest){target="_blank"}, che riguardano anche [!DNL Real-Time CDP].
 
@@ -188,7 +190,7 @@ Scopri i video tutorial e gli articoli di supporto più recenti per Real-Time CD
 
 * Documentazione del prodotto: [Real-Time CDP](https://experienceleague.adobe.com/it/docs/real-time-customer-data-platform){target="_blank"}
 
-### [!DNL Adobe Analytics] {#tutorials-analytics}
+### [!DNL Adobe Analytics] video e articoli di supporto {#tutorials-analytics}
 
 Le versioni di Adobe Analytics funzionano su un modello di distribuzione continua, che consente un approccio più scalabile e graduale all’implementazione delle funzioni. Le note sulla versione sono aggiornate più volte al mese. Per le nuove funzioni e le correzioni, consulta le [[!DNL Analytics] note sulla versione](https://experienceleague.adobe.com/it/docs/analytics/release-notes/latest){target="_blank"}.
 
@@ -206,7 +208,7 @@ New articles and updates to existing articles for [!DNL Analytics].
 | February 2026 | [Data Warehouse export contains values exceeding 255 bytes due to escape sequences](https://experienceleague.adobe.com/it/docs/experience-cloud-kcs/kbarticles/ka-29977){target="_blank"} | New article | Learn about the solutions to the issue when Data Warehouse export contains field values that exceed the 255-byte limit because special characters are escaped with additional backslashes. |
 -->
 
-### [!DNL Adobe Customer Journey Analytics] {#tutorials-cja}
+### [!DNL Adobe Customer Journey Analytics] video e articoli di supporto {#tutorials-cja}
 
 Per le nuove funzioni e le correzioni, consulta le [[!DNL Customer Journey Analytics] note sulla versione](https://experienceleague.adobe.com/it/docs/analytics-platform/using/releases/latest?lang=it#releases){target="_blank"}.
 
@@ -230,13 +232,13 @@ Nuovi articoli e aggiornamenti ad articoli esistenti per [!DNL Customer Journey 
 | --------- | ---- | ---- | ----------- |
 | Ottobre 2026 | [I contenitori di campi derivati sono limitati all&#39;ambito evento, sessione e persona](https://experienceleague.adobe.com/it/docs/experience-cloud-kcs/kbarticles/ka-50143) | Nuovo articolo | Scopri le soluzioni al problema quando le funzioni dei campi derivati in Customer Journey Analytics supportano solo i contenitori evento, sessione e ambito persona e non consentono a una dimensione di agire come contenitore. |
 
-### [!DNL Marketing Campaign Analytics] (precedentemente [!DNL Mix Modeler]) {#tutorials-mca}
+### [!DNL Marketing Campaign Analytics] video e articoli di supporto {#tutorials-mca}
 
 [!DNL Marketing Campaign Analytics] è basato su [!DNL Adobe Experience Platform] e misura le prestazioni delle campagne e aiuta a ottimizzare la pianificazione marketing tra canali a pagamento, guadagnati e di proprietà. Per le nuove funzioni e le correzioni, consulta le [[!DNL Marketing Campaign Analytics] note sulla versione](https://experienceleague.adobe.com/it/docs/marketing-campaign-analytics/using/releases/latest){target="_blank"}.
 
 * [Documentazione di Marketing Campaign Analytics](https://experienceleague.adobe.com/it/docs/marketing-campaign-analytics/using/overview){target="_blank"} per trovare panoramiche di prodotto, guide pratiche e informazioni sulla versione.
 
-### [!DNL Adobe Experience Manager] {#tutorials-aem}
+### [!DNL Adobe Experience Manager] video e articoli di supporto {#tutorials-aem}
 
 Per le nuove funzioni e le correzioni, consulta le [[!DNL Experience Manager] note sulla versione di as a Cloud Service](https://experienceleague.adobe.com/it/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current){target="_blank"}.
 
@@ -692,7 +694,7 @@ Nuovi articoli e aggiornamenti ad articoli esistenti per [!DNL Experience Manage
 | Ottobre 2026 | [Conservazione ed eliminazione del registro in Adobe Experience Manager as a Cloud Service](https://experienceleague.adobe.com/it/docs/experience-cloud-kcs/kbarticles/ka-43643) | Nuovo articolo | Scopri le soluzioni al problema quando hai domande su quanto tempo AEM as a Cloud Service conserva i file di registro e come i dati di registro vengono accessibili ed eliminati. |
 | Ottobre 2026 | [Il ruolo AEM Cloud Manager non viene aggiornato dopo l&#39;assegnazione del profilo](https://experienceleague.adobe.com/it/docs/experience-cloud-kcs/kbarticles/ka-42376) | Nuovo articolo | Scopri le soluzioni al problema quando il tuo ruolo non viene aggiornato in AEM Cloud Manager dopo l’assegnazione del profilo di prodotto Cloud Manager richiesto in Adobe Admin Console. |
 
-### [!DNL Adobe Commerce] {#tutorials-commerce}
+### [!DNL Adobe Commerce] video e articoli di supporto {#tutorials-commerce}
 
 Per le nuove funzioni e le correzioni, consulta le [[!DNL Adobe Commerce] note sulla versione di as a Cloud Service](https://experienceleague.adobe.com/it/docs/commerce/cloud-service/release-notes){target="_blank"} o le [note sulla versione per [!DNL Adobe Commerce] e [!DNL Magento Open Source]](https://experienceleague.adobe.com/it/docs/commerce-operations/release/notes/adobe-commerce/overview){target="_blank"}.
 
@@ -730,7 +732,7 @@ Nuovi articoli e aggiornamenti agli articoli esistenti per Adobe Commerce.
 | Ottobre 2026 | [Guida generale alla risoluzione dei problemi dei moduli personalizzati](https://experienceleague.adobe.com/it/docs/experience-cloud-kcs/kbarticles/ka-51556) | Nuovo articolo | Scopri le soluzioni al problema quando le funzioni del modulo personalizzato in Adobe Commerce non funzionano come previsto e il problema non viene segnalato da messaggi di errore evidenti. |
 | Ottobre 2026 | [Riscaldamento della cache e sito non disponibile in Adobe Commerce](https://experienceleague.adobe.com/it/docs/experience-cloud-kcs/kbarticles/ka-51557) | Nuovo articolo | Scopri le soluzioni al problema quando lo script di riscaldamento della cache alla fine della fase di post-distribuzione invia richieste a una frequenza talmente elevata che le istanze di Adobe Commerce su infrastruttura cloud non riescono a gestire, con conseguente blocco della distribuzione o downtime del sito. |
 
-### [!DNL Adobe Target] {#tutorials-target}
+### [!DNL Adobe Target] video e articoli di supporto {#tutorials-target}
 
 Per le nuove funzioni e le correzioni, consulta le [[!DNL Adobe Target] note sulla versione](https://experienceleague.adobe.com/it/docs/target/using/release-notes/release-notes){target="_blank"}.
 
@@ -742,7 +744,7 @@ Guarda i tutorial di [!DNL Adobe Target] [&#128279;](https://experienceleague.ad
 | ----------- | ---------- | ---------- | ---------- |
 | Ottobre 2026 | [Consigli basati su attributi di profilo](https://experienceleague.adobe.com/it/docs/target-learn/tutorials/recommendations/most-viewed-by-profile-attribute){target="_blank"} | Video | Scopri come utilizzare la funzione Attributi più visualizzati di profilo di Adobe Target per fornire consigli localizzati specifici per segmento invece di un elenco di popolarità valido per tutti. |
 
-### [!DNL Adobe Campaign] {#tutorials-campaign}
+### [!DNL Adobe Campaign] video e articoli di supporto {#tutorials-campaign}
 
 Per le nuove funzioni e le correzioni, consulta le note sulla versione per [[!DNL Campaign] v8](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/releases/release-notes){target="_blank"}, [[!DNL Campaign Classic] v7](https://experienceleague.adobe.com/it/docs/campaign-classic/using/release-notes/latest-release){target="_blank"}, [[!DNL Campaign] Interfaccia utente Web](https://experienceleague.adobe.com/it/docs/campaign-web/v8/release-notes/release-notes){target="_blank"} e [[!DNL Campaign Standard]](https://experienceleague.adobe.com/it/docs/campaign-standard/using/release-notes/release-notes){target="_blank"}.
 
@@ -768,7 +770,7 @@ Nuovi articoli e aggiornamenti ad articoli esistenti per [!DNL Campaign].
 | Ottobre 2026 | [Organizzazione mancante durante l&#39;accesso alla console client](https://experienceleague.adobe.com/it/docs/experience-cloud-kcs/kbarticles/ka-51055) | Nuovo articolo | Scopri le soluzioni al problema quando Adobe Campaign Classic Client Console non elenca l’organizzazione richiesta durante l’accesso IMS, anche se lo stesso Adobe ID accede all’istanza tramite l’interfaccia web. |
 | Ottobre 2026 | [La consegna di e-mail non riesce per i tipi di eventi transazionali in Adobe Campaign](https://experienceleague.adobe.com/it/docs/experience-cloud-kcs/kbarticles/ka-49447) | Nuovo articolo | Scopri le soluzioni al problema quando le consegne e-mail per i tipi di eventi transazionali in Adobe Campaign non riescono durante la preparazione dei messaggi e l’errore DLV-490094 *Errore durante il download* viene visualizzato per le immagini. |
 
-### [!DNL Adobe Journey Optimizer] {#tutorials-ajo}
+### [!DNL Adobe Journey Optimizer] video e articoli di supporto {#tutorials-ajo}
 
 Per le nuove funzioni e le correzioni, consulta le [[!DNL Journey Optimizer] note sulla versione](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/whats-new/release-notes){target="_blank"}.
 
@@ -800,7 +802,7 @@ Nuovi articoli e aggiornamenti ad articoli esistenti per [!DNL Journey Optimizer
 * Documentazione di [[!DNL Journey Optimizer] &#x200B;](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/ajo-home){target="_blank"} - [Video dimostrativi](https://experienceleague.adobe.com/it/docs/journey-optimizer-learn/tutorials/overview){target="_blank"}
 * [Documentazione relativa alla gestione delle decisioni](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/decisioning/offer-decisioning/get-started-decision/starting-offer-decisioning){target="_blank"} - [Video dimostrativi](https://experienceleague.adobe.com/it/docs/journey-optimizer-learn/tutorials/decision-capabilities/decision-management/introduction-to-decision-management){target="_blank"} - [Ultimi aggiornamenti della documentazione](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/whats-new/documentation-updates){target="_blank"}
 
-### [!DNL Adobe Journey Optimizer B2B Edition] {#tutorials-ajo-b2b}
+### [!DNL Adobe Journey Optimizer B2B Edition] video e articoli di supporto {#tutorials-ajo-b2b}
 
 Per le nuove funzioni e le correzioni, consulta le [[!DNL Journey Optimizer B2B Edition] note sulla versione](https://experienceleague.adobe.com/it/docs/journey-optimizer-b2b/user/release-notes){target="_blank"}.
 
@@ -812,7 +814,7 @@ Trova risorse di apprendimento per Journey Optimizer B2B Edition.
 * [Documentazione del prodotto](https://experienceleague.adobe.com/it/docs/journey-optimizer-b2b/user/guide-overview){target="_blank"} di [!DNL Journey Optimizer B2B Edition]
 * [Panoramiche video e tutorial](https://experienceleague.adobe.com/it/docs/journey-optimizer-b2b-learn/tutorials/overview){target="_blank"} di [!DNL Journey Optimizer B2B Edition]
 
-### [!DNL Adobe Marketo Engage] {#tutorials-marketo}
+### [!DNL Adobe Marketo Engage] video e articoli di supporto {#tutorials-marketo}
 
 Per le nuove funzioni e le correzioni, consulta le [[!DNL Marketo Engage] note sulla versione](https://experienceleague.adobe.com/it/docs/marketo/using/release-notes/current){target="_blank"}.
 
@@ -839,7 +841,7 @@ New articles and updates to existing articles for [!DNL Marketo].
 | February 2026 | [Understanding persistent report subscriptions for standard analytics reports](https://experienceleague.adobe.com/it/docs/experience-cloud-kcs/kbarticles/ka-29909){target="_blank"} | New article | Learn about the solutions to the issue when Marketo Engage continues sending scheduled subscription emails for standard workspace-level analytics reports even when the report isn't a custom or standalone report. |
 -->
 
-### [!DNL Adobe Workfront] {#tutorials-workfront}
+### [!DNL Adobe Workfront] video e articoli di supporto {#tutorials-workfront}
 
 Per le nuove funzioni e le correzioni, consulta le [[!DNL Workfront] versioni del prodotto](https://experienceleague.adobe.com/it/docs/workfront/using/product-announcements/product-releases/product-releases){target="_blank"} o l&#39;attività [[!DNL Workfront Fusion] versione](https://experienceleague.adobe.com/it/docs/workfront-fusion/using/fusion-release-activity/fusion-release-activity){target="_blank"}.
 
@@ -868,7 +870,7 @@ New articles and updates to existing articles for [!DNL Workfront].
 
 Per la documentazione più recente sul prodotto, consulta la pagina home della documentazione di [Adobe [!DNL Workfront] &#x200B;](https://experienceleague.adobe.com/it/docs/workfront/using/home){target="_blank"}.
 
-### [!DNL Adobe GenStudio for Performance Marketing] {#tutorials-genstudio-marketing}
+### [!DNL Adobe GenStudio for Performance Marketing] video e articoli di supporto {#tutorials-genstudio-marketing}
 
 Per le nuove funzioni e le correzioni, consulta le [[!DNL GenStudio for Performance Marketing] note sulla versione](https://experienceleague.adobe.com/it/docs/genstudio-for-performance-marketing/user-guide/release-notes#latest){target="_blank"}.
 
@@ -886,13 +888,13 @@ Tutorial video per GenStudio for Performance Marketing.
 * [Documentazione del prodotto](https://experienceleague.adobe.com/it/docs/genstudio-for-performance-marketing/user-guide/home){target="_blank"} per GenStudio for Performance Marketing
 * Informazioni su [GenStudio for Performance Marketing](https://business.adobe.com/it/products/genstudio-for-performance-marketing.html)
 
-### [!DNL Adobe Pass] {#tutorials-pass}
+### [!DNL Adobe Pass] video e articoli di supporto {#tutorials-pass}
 
 [!DNL Adobe Pass] è una piattaforma TV multischermo che consente ai broadcaster, agli operatori di reti via cavo e ai fornitori di servizi di creare e monetizzare esperienze di visione coinvolgenti e personalizzate. Per le nuove funzioni e le correzioni, consulta le [[!DNL Adobe Pass] note sulla versione](https://experienceleague.adobe.com/it/docs/pass/authentication/product-releases/2026/auth-rn-370){target="_blank"}.
 
 * Consulta la [documentazione di Adobe Pass](https://experienceleague.adobe.com/it/docs/pass){target="_blank"} per informazioni specifiche su versione, requisiti di sistema, limitazioni, problemi risolti e problemi noti.
 
-### [!DNL Adobe Document Cloud] {#tutorials-document-cloud}
+### [!DNL Adobe Document Cloud] video e articoli di supporto {#tutorials-document-cloud}
 
 Guarda i nuovi tutorial pubblicati per [!DNL Document Cloud], inclusi [!DNL Acrobat Services] e [!DNL Acrobat Sign].
 
@@ -909,7 +911,7 @@ Per sfogliare i tutorial di [!DNL Document Cloud], consulta:
 * [Tutorial API sui servizi Adobe Acrobat](https://experienceleague.adobe.com/it/docs/acrobat-services-learn/tutorials/overview){target="_blank"}
 * [Formazione e supporto Document Cloud](https://helpx.adobe.com/it/support/document-cloud.html)
 
-### [!DNL Adobe Creative Cloud] for enterprise {#tutorials-creative-cloud}
+### [!DNL Adobe Creative Cloud for enterprise] video e articoli di supporto {#tutorials-creative-cloud}
 
 Sfoglia la libreria di tutorial per [Creative Cloud for enterprise](https://experienceleague.adobe.com/it/docs/creative-cloud-enterprise-learn/cce-learning-hub/overview){target="_blank"} per ulteriori informazioni.
 
@@ -926,7 +928,7 @@ Nuovi tutorial per [!DNL Firefly Graph], lo strumento di automazione creativa ba
 | Ottobre 2026 | [Dalla descrizione allo storyboard: esplorare le indicazioni video prima della produzione](https://experienceleague.adobe.com/it/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/brief-to-storyboard){target="_blank"} | Video | Scopri come trasformare un breve e alcuni riferimenti in fotogrammi storyboard, generare brevi test di movimento e confrontare due direzioni una accanto all’altra nelle bacheche Firefly. |
 | Ottobre 2026 | [Ritocca più velocemente e mantieni i pixel originali](https://experienceleague.adobe.com/it/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/retouch-faster){target="_blank"} | Video | Scopri come aggiungere ombre naturali a una foto di prodotto in Photoshop con Harmonize mantenendo intatti i pixel originali. |
 
-### [!DNL Adobe Brand Concierge] {#tutorials-brand-concierge}
+### [!DNL Adobe Brand Concierge] video e articoli di supporto {#tutorials-brand-concierge}
 
 Per le nuove funzioni e le correzioni, consulta le [[!DNL Brand Concierge] note sulla versione](https://experienceleague.adobe.com/it/docs/brand-concierge/content/release-notes/current){target="_blank"}.
 
@@ -947,7 +949,7 @@ Visualizza nuove esercitazioni per [!DNL Adobe Brand Concierge].
 | Ottobre 2026 | [Configurazione tecnica e funzionalità facoltative](https://experienceleague.adobe.com/it/docs/brand-concierge/content/go-live-guide/technical-setup-and-optional-features){target="_blank"} | Tutorial | Scopri la configurazione tecnica necessaria per implementare Brand Concierge (gestione dei tag, targeting delle pagine, sandbox di AEP e flussi di dati), oltre a funzioni opzionali come prenotazione di riunioni, chat in tempo reale e integrazione con Marketo. |
 | Ottobre 2026 | [Elenco di controllo e piano di rollout precedenti alla pubblicazione](https://experienceleague.adobe.com/it/docs/brand-concierge/content/go-live-guide/your-pre-go-live-checklist-and-rollout-plan){target="_blank"} | Tutorial | Scorri l’elenco di controllo pre-go-live per Brand Concierge e scopri come implementare gradualmente, dai test interni al traffico completo, monitorando la qualità lungo il percorso. |
 
-### [!DNL Adobe Brand Visibility] (precedentemente [!DNL Adobe LLM Optimizer]) {#tutorials-llm-optimizer}
+### [!DNL Adobe Brand Visibility] (in precedenza [!DNL Adobe LLM Optimizer]) video e articoli di supporto {#tutorials-llm-optimizer}
 
 Per le nuove funzioni e le correzioni, consulta le [[!DNL Brand Visibility] note sulla versione](https://abv.adobe.com/articles/release-notes){target="_blank"}.
 
