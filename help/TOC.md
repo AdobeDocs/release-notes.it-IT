@@ -4,7 +4,7 @@ product: experience cloud
 user-guide-title: Note sulla versione di Adobe Experience Cloud
 breadcrumb-title: Note centrali sulla versione
 user-guide-description: Scopri le nuove funzioni, le correzioni e gli avvisi importanti di Adobe Experience Cloud ed Experience Platform.
-user-guide-url: https://www.adobe.com
+user-guide-url: https://www.adobe.com/it
 color: red
 source-git-commit: 8bcf5fd3851c9536575aec3640d65959d236c5be
 workflow-type: tm+mt
