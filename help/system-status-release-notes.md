@@ -2,12 +2,12 @@
 title: Note sulla versione di Adobe System Status
 description: Cronologia delle versioni di Adobe System Status (status.adobe.com).
 doc-type: release notes
-last-update: November 2026
+last-update: December 2026
 author: mfrei
-source-git-commit: 7c1a3d1b65801e3ae5f6b17cfc32e6e3de249fc3
+source-git-commit: 101bc2c64ddeb975081ee14fc9e94417bee7066c
 workflow-type: tm+mt
-source-wordcount: '401'
-ht-degree: 21%
+source-wordcount: '552'
+ht-degree: 17%
 ---
 
 # Note sulla versione di [!DNL Adobe System Status] {#status-release-notes}
@@ -22,6 +22,7 @@ Questa pagina tiene traccia di [!DNL Adobe System Status] aggiornamenti nel temp
 
 | Data | Aggiornamenti |
 | ------- | ------- |
+| 10 dicembre 2026 | <ul><li>Problemi di AEM Cloud Service che influiscono sulla tua organizzazione: visualizza i problemi di Adobe Experience Manager as a Cloud Service che influiscono direttamente sulla tua organizzazione e ricevi le notifiche tramite il metodo di notifica preferito (e-mail, Slack o team)</li><li>Miglioramento della rilevanza di Eventi personali: visualizza gli eventi che interessano la tua organizzazione e corrispondono ai tuoi diritti e abbonamenti; nuovi filtri Organizzazione, Diritti e Abbonamenti</li><li>Consigli migliorati per l’abbonamento ai prodotti: seleziona i consigli che corrispondono più rapidamente alle tue adesioni quando crei o modifichi gli abbonamenti</li><li>Miglioramenti dell’Assistente virtuale AI: visualizza gli articoli della guida pertinenti insieme agli eventi di stato nei risultati di ricerca</li><li>API MCP di stato pubblico: connetti i dati di Adobe Status agli agenti di intelligenza artificiale e ai modelli in linguaggio di grandi dimensioni; consulta la documentazione di [MCP Server](https://developer.adobe.com/adobe-status/)</li><li>API di sottoscrizione di stato pubblico: gestire le sottoscrizioni a livello di programmazione; vedere il [riferimento API](https://developer.adobe.com/adobe-status/)</li><li>Terminologia e ordinamento cloud: **Experience Cloud** è ora denominato **CX Enterprise** in Adobe Status e le inserzioni cloud sono raggruppate e ordinate in modo più chiaro</li></ul> |
 | 16 settembre 2026 | <ul><li>Contesto nell’Assistente virtuale AI: supporta il contesto tra prompt consecutivi per conversazioni più efficienti</li><li>Home page, Cloud e pagine di prodotto predefinite: gli eventi ora vengono impostati in base alle adesioni e agli abbonamenti; passa da **Tutti** a **Eventi personali** per visualizzare altri eventi</li><li>Stato MCP (beta): collega le API di stato direttamente agli agenti di intelligenza artificiale e alle LLM tramite Model Context Protocol (MCP); per partecipare alla beta del cliente, invia un’e-mail a statuscom-adobe-support@adobe.com</li></ul> |
 | 4 giugno 2026 | <ul><li>Disponibilità generale di AI Virtual Assistant: accesso più rapido e conversazionale alle informazioni sugli eventi e sugli abbonamenti su web e dispositivi mobili</li><li>Notifiche di Microsoft Teams: pubblica eventi in corso per un abbonamento a un canale Team quando crei o modifichi l’abbonamento</li><li>Aggiungi al calendario dalle e-mail di abbonamento (Outlook e altri calendari) per manutenzione ed eventi futuri</li><li>Correzioni di problemi di accessibilità e altri miglioramenti</li></ul> |
 | Marzo 2026 | <ul><li>Assistente virtuale IA - Beta</li><li>Correzioni di bug e miglioramenti</li></ul> |
